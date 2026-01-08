@@ -14,8 +14,9 @@ export class DummyJsonService {
   constructor(private http: HttpClient) { }
 
 
-  async login(data: any): Promise<any> {
+  async login(): Promise<any> {
     // console.log(data)
+    const data = { username: 'emilys', password: 'emilyspass' }
     return await this.http.post(
       'https://dummyjson.com/auth/login',
       data,

@@ -50,8 +50,9 @@ export class LoginComponent {
     }
   }
   async loginUser(val: any) {
+    // console.log(val)
     try {
-      const response = await this.service.login(val);
+      const response = await this.service.login();
       console.log('Login successful:', response);
 
       // Access the token here
